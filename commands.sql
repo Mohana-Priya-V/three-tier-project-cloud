@@ -11,8 +11,9 @@ CREATE TABLE users (
 
 INSERT INTO users (username, password, email) 
 VALUES 
-('MithranYT', 'Sensitive123#', 'LearnWithMithran@example.com'),
-('Arun', 'Arun123', 'arun@example.com'),
-('Surya', 'Surya123', 'surya@example.com');
+('MohanaPriya', 'Mohana@123', 'mohanapriya@example.com'),
+('Kavya', 'Kavya@123', 'kavya@example.com'),
+('Ananya', 'Ananya@123', 'ananya@example.com');
+
 
 SELECT * FROM users;

@@ -7,9 +7,9 @@ CORS(app)
 
 # Add your Database connection details in the below three lines
 db_config = {
-    "host": "ytdb.cpk8oagkgyaz.ap-south-1.rds.amazonaws.com",  
+    "host": "ytdb.cpoc6eku4cdr.eu-north-1.rds.amazonaws.com",  
     "user": "admin",
-    "password": "Admin123#",
+    "password": "MOpr2025*",
     "database": "ytdatabase"
 }
 
